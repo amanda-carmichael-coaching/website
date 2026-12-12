@@ -38,6 +38,55 @@
     Cache-Control = "public, max-age=3600"
 
 [[redirects]]
+  from = "/journal/success.html"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/journal/success/"
-  to = "/journal/success.html"
-  status = 200
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/journal/success"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/journal/success/*"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/journal/"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/journal"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/journal/*"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/assets/WILDHEART-90-Day-Journal-Final.pdf"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/assets/WILDHEART-90-Day-Journal-Cover.jpg"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
