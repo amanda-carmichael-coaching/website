@@ -37,6 +37,16 @@
   [headers.values]
     Cache-Control = "public, max-age=3600"
 
+[[headers]]
+  for = "/cywo-journal-k7m2/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/assets/Coach-Your-Way-Out-90-Day-Journal*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 [[redirects]]
   from = "/journal/success.html"
   to = "https://www.skool.com/coachyourwayout"
