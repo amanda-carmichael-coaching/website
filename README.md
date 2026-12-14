@@ -1,2 +1,2 @@
 # website
-Official website and funnel for Amanda Carmichael Coaching and The WILDHEART Coach.
+Official website for Coach Your Way Out by Amanda Carmichael.
