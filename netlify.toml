@@ -100,3 +100,58 @@
   to = "https://www.skool.com/coachyourwayout"
   status = 301
   force = true
+
+# Retire the old WILDHEART lead-magnet pages. Send them to the Skool community.
+[[redirects]]
+  from = "/shortcut"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shortcut/"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shortcut/*"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wildheart-shortcut"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wildheart-shortcut/"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wildheart-shortcut/*"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/assets/WILDHEART-Shortcut-Final.pdf"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/assets/WILDHEART-Shortcut-Cover.jpg"
+  to = "https://www.skool.com/coachyourwayout"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/assets/wildheart-logo.webp"
+  to = "/assets/cywo-logo.webp"
+  status = 301
+  force = true
