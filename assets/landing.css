@@ -246,6 +246,41 @@ p { text-wrap: pretty; }
   font-style: italic;
 }
 
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 1.6rem;
+}
+
+.testimonial {
+  margin: 0;
+  padding: 22px 22px 18px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  background: var(--cream);
+}
+
+.testimonial blockquote {
+  margin: 0;
+}
+
+.testimonial blockquote p {
+  margin: 0 0 0.85rem;
+}
+
+.testimonial blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.testimonial figcaption {
+  margin-top: 1rem;
+  color: var(--navy);
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
 .site-footer { border-top: 1px solid var(--line); }
 
 .footer-brand { padding: 36px 0 8px; background: var(--cream); }
